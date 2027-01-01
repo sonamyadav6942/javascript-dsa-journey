@@ -13,21 +13,19 @@ else {
 }
 */
 
-let str = "JavaScriptjava";
+
+let str = "banana";
 
 let frequency = {};
 
 for(let i = 0; i < str.length; i++){
+
   if(frequency[str[i]]){
     frequency[str[i]]++
   }
   else{
-    frequency[str[i]] = 1
-}
-}
-for(let key in frequency){
-  if(frequency[str[key]]){
-    console.log(key, "appears", str[key], "times")
+    frequency[str[i]] = 1;
   }
 }
 
+console.log(frequency);
