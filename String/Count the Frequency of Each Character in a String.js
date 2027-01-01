@@ -29,3 +29,7 @@ for(let i = 0; i < str.length; i++){
 }
 
 console.log(frequency);
+
+for(let key in frequency){
+    console.log(key);
+}
