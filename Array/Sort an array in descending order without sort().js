@@ -12,4 +12,4 @@ for(let i = 0; i < arr.length; i++){
     }
 }
 
-console.log("After sorted an array", arr);
+console.log("After sorted an array will be", arr);
